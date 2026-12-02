@@ -1,0 +1,16 @@
+# 构建产物 / Build output
+bin/
+obj/
+out/
+*.pdb
+*.nupkg
+
+# 临时文件 / Temp
+tmp/
+*.log
+*.cache
+
+# 系统文件 / OS files
+Thumbs.db
+desktop.ini
+.DS_Store
